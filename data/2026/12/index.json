@@ -1,0 +1,16 @@
+{
+    "list": [
+        {
+            "date": "2026-12-02T09:31:22.077Z",
+            "title": "Storybook 11",
+            "url": "https://storybook.js.org/blog/storybook-11/",
+            "content": "Storybook 11リリース。\nNode.js 22.12以上が必須となり、Create React AppプリセットとYarn Plug'n'Playのサポートを終了。\nAIエージェント向けの公式スキルとClaude Code/Codexプラグイン、ヘッドレスで利用できる`storybook tools`コマンドを追加。\n型安全なCSF 4のファクトリーAPI、変更されたストーリーを一覧で確認するUIレビューページを追加。",
+            "tags": [
+                "storybook",
+                "ReleaseNote",
+                "AI"
+            ],
+            "relatedLinks": []
+        }
+    ]
+}
