@@ -1,0 +1,21 @@
+{
+  "list": [
+    {
+      "date": "2026-12-02T06:34:23.820Z",
+      "title": "What Is Agent Browser and How Does It Work? · Cloudbrowser",
+      "url": "https://cloudbrowser.tv/blog/agent-browser",
+      "content": "Vercel Labsのagent-browserで検索フォームを操作する入門。\nアクセシビリティ情報に基づく要素参照で入力・クリックし、操作後のスナップショットを確認する。起動済みのChromeにCDPで接続してページのスナップショットを取得する例もある。",
+      "tags": [
+        "browser",
+        "Tools",
+        "article"
+      ],
+      "relatedLinks": [
+        {
+          "title": "CDP Mode | agent-browser",
+          "url": "https://agent-browser.dev/cdp-mode"
+        }
+      ]
+    }
+  ]
+}
