@@ -11,6 +11,17 @@
                 "AI"
             ],
             "relatedLinks": []
+        },
+        {
+            "date": "2026-12-03T07:04:26.727Z",
+            "title": "Next.js 16.5 | Next.js",
+            "url": "https://nextjs.org/blog/next-16-5",
+            "content": "Next.js 16.5リリース。\n`use cache: remote`のキャッシュをデプロイ間で再利用する機能、`next build --analyze`、`prefetch=\"navigation\"`を追加。\n`next upgrade --ci`による自動更新の設定、実験的なGo Route Handlersと画像最適化のセーフモードを追加。\nTurbopackのビルド性能とメモリ使用量を改善し、ディスクキャッシュの自動削除をデフォルトで有効化。",
+            "tags": [
+                "Next.js",
+                "ReleaseNote"
+            ],
+            "relatedLinks": []
         }
     ]
 }
