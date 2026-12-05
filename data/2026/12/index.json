@@ -33,6 +33,18 @@
                 "ReleaseNote"
             ],
             "relatedLinks": []
+        },
+        {
+            "date": "2026-12-05T00:54:53.858Z",
+            "title": "pnpm 12.27.0 | pnpm",
+            "url": "https://pnpm.io/blog/releases/12.27.0",
+            "content": "pnpm 12.27.0リリース。\nGitHub ReleasesからCLIツールをインストールする`gh-release:`プロトコルと`ghReleaseTools`設定を追加。\n`aqua:`でgzip圧縮された実行ファイルと`.tar.xz`形式に対応、Windowsで`node_modules/.bin`に`.exe`を追加するように変更など",
+            "tags": [
+                "pnpm",
+                "ReleaseNote",
+                "security"
+            ],
+            "relatedLinks": []
         }
     ]
 }
