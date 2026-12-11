@@ -80,6 +80,17 @@
                 "ReleaseNote"
             ],
             "relatedLinks": []
+        },
+        {
+            "date": "2026-12-11T02:00:07.911Z",
+            "title": "Release pnpm 12.29 · pnpm/pnpm",
+            "url": "https://github.com/pnpm/pnpm/releases/tag/v12.29.0",
+            "content": "pnpm 12.29.0リリース。\n`pnpm install --filter`で直接依存を選択してインストールできるように、`crate:`の開発依存の実行ファイルのビルドに対応。\n`rustup@tool:`のサポート、`dependenciesMeta.<name>.optional`で依存を任意にする設定を追加など",
+            "tags": [
+                "pnpm",
+                "ReleaseNote"
+            ],
+            "relatedLinks": []
         }
     ]
 }
