@@ -91,6 +91,19 @@
                 "ReleaseNote"
             ],
             "relatedLinks": []
+        },
+        {
+            "date": "2026-12-13T07:26:44.021Z",
+            "title": "WebAssembly from the Ground Up",
+            "url": "https://wasmgroundup.com/",
+            "content": "JavaScriptでコンパイラを作りながらWebAssemblyを学ぶ書籍。\n何もしないWasmを作成してWebAssemblyの構造の解説、Waferという言語のコンパイラを実装し、WebAssemblyの命令セットやバイナリ形式を学ぶ。",
+            "tags": [
+                "WebAssembly",
+                "JavaScript",
+                "compiler",
+                "book"
+            ],
+            "relatedLinks": []
         }
     ]
 }
