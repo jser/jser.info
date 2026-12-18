@@ -104,6 +104,18 @@
                 "book"
             ],
             "relatedLinks": []
+        },
+        {
+            "date": "2026-12-18T01:48:45.778Z",
+            "title": "Node.js — Node.js 26.15.1 fixes a critical vulnerability in JSON.parse",
+            "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+            "content": "Node.js 26.xのセキュリティリリース。\nNode.js 26.15.1で修正された`JSON.parse()`の重大な脆弱性について。\n不正な入れ子のJSONによってメモリ破損が発生し、プロセスのクラッシュや任意コードの実行につながる。\nNode.js 26.15.0以前の26系と27系の一部のalpha版が対象で、24系と22系は影響を受けない。",
+            "tags": [
+                "nodejs",
+                "security",
+                "ReleaseNote"
+            ],
+            "relatedLinks": []
         }
     ]
 }
