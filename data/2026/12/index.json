@@ -127,6 +127,20 @@
                 "ReleaseNote"
             ],
             "relatedLinks": []
+        },
+        {
+            "date": "2026-12-19T14:06:48.290Z",
+            "title": "Release vite-plus v1.11.1 · voidzero-dev/vite-plus",
+            "url": "https://github.com/voidzero-dev/vite-plus/releases/tag/v1.11.1",
+            "content": "Vite+ 1.11.1リリース。\n`vp check`/`vp fmt`/`vp lint`が`vite.config.ts`を実行せずに静的な`fmt`/`lint`設定を読み取るように変更。\nパッケージマネージャーのダウンロード時にプロジェクトの`.npmrc`を参照しないように変更、キャッシュをレジストリごとに分離など",
+            "tags": [
+                "vite",
+                "CLI",
+                "Tools",
+                "security",
+                "ReleaseNote"
+            ],
+            "relatedLinks": []
         }
     ]
 }
