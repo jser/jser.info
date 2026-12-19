@@ -154,6 +154,18 @@
                 "ReleaseNote"
             ],
             "relatedLinks": []
+        },
+        {
+            "date": "2026-12-19T14:15:09.716Z",
+            "title": "Release v10.0.0 · TypeStrong/ts-loader",
+            "url": "https://github.com/TypeStrong/ts-loader/releases/tag/v10.0.0",
+            "content": "ts-loader v10.0.0リリース。\nTypeScript 7.1.2以上/Node.js 22.12以上を必須とし、コンパイルと型チェックを`typescript/sync` APIへ移行。\n`getCustomTransformers`/`happyPackMode`など7つのオプションを削除し、`thread-loader`のワーカー内での実行のサポート終了。\n型チェックを伴うビルドのパフォーマンスを改善。\n`declaration`有効時の再ビルドで変更のない宣言ファイルを再出力する問題、webpackの永続キャッシュと型エラーの不整合を修正。",
+            "tags": [
+                "TypeScript",
+                "webpack",
+                "ReleaseNote"
+            ],
+            "relatedLinks": []
         }
     ]
 }
