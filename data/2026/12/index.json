@@ -194,6 +194,22 @@
                 "css"
             ],
             "relatedLinks": []
+        },
+        {
+            "date": "2026-12-20T06:38:23.116Z",
+            "title": "Elyx — Design with your agents, right where you build",
+            "url": "https://elyx.design/",
+            "content": "デザインをコードと同じように管理できるデザインエディタ。\n専用言語のプレーンテキスト形式`.elyx`でデザインを保存し、Gitによる変更管理やReactコンポーネントの読み込みに対応している。\nCLIやAI Agentでの操作に対応している。",
+            "tags": [
+                "Design",
+                "Tools",
+                "React",
+                "AI",
+                "macOS",
+                "windows",
+                "linux"
+            ],
+            "relatedLinks": []
         }
     ]
 }
