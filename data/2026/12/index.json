@@ -166,6 +166,19 @@
                 "ReleaseNote"
             ],
             "relatedLinks": []
+        },
+        {
+            "date": "2026-12-20T04:53:21.977Z",
+            "title": "Announcing TanStack Hotkeys 1.0 | TanStack Blog",
+            "url": "https://tanstack.com/blog/announcing-tanstack-hotkeys-v1",
+            "content": "TanStack Hotkeys 1.0リリース。\n型安全なキーボードショートカットライブラリ\n`useHotkey`によるキーの組み合わせや連続入力の登録、`HotkeysProvider`によるスコープ管理に対応する。\nキーボード配列やIME入力への対応、入力欄やダイアログとの競合回避、ショートカットの変更・記録、`aria-keyshortcuts`向けの出力などを提供する。",
+            "tags": [
+                "TanStack",
+                "library",
+                "accessibility",
+                "ReleaseNote"
+            ],
+            "relatedLinks": []
         }
     ]
 }
