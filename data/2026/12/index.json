@@ -179,6 +179,21 @@
                 "ReleaseNote"
             ],
             "relatedLinks": []
+        },
+        {
+            "date": "2026-12-20T05:16:18.953Z",
+            "title": "Paper – design, share, ship",
+            "url": "https://paper.design/",
+            "content": "HTML/CSSをベースにしたキャンバスでUIを作成するデザインツール。\nデザインをコードとして出力でき、MCP経由でAIエージェントがキャンバスの読み書きやコードベースとの連携を行える。\nエージェントを通じてデザイントークンやコンポーネントを同期し、APIやデータベースのデータをデザインに取り込める。",
+            "tags": [
+                "Design",
+                "Tools",
+                "MCP",
+                "AI",
+                "HTML",
+                "css"
+            ],
+            "relatedLinks": []
         }
     ]
 }
