@@ -210,6 +210,18 @@
                 "linux"
             ],
             "relatedLinks": []
+        },
+        {
+            "date": "2026-12-21T01:37:32.368Z",
+            "title": "Bun 1.5 | Bun Blog",
+            "url": "https://bun.com/blog/bun-v1.5",
+            "content": "Bun 1.5リリース。\n破壊的変更として、`Bun.serve()`と`bun build`のデフォルトを本番環境向けに変更、`bun test`の非同期アサーションで`await`が必須になった。\n`bun compile`を`bun build --compile --aot`のaliasに変更、`bun lint`がESLint/oxlintの設定を利用できるように。\n`bun check -i`による差分の型チェック、`bun test`が`vitest`パッケージをimportしたテストファイルを実行できるように。\n`Bun.serve()`のHTTP/2対応、`Bun.Archive`のZip対応、`Bun.diff`の追加など。",
+            "tags": [
+                "Bun",
+                "TypeScript",
+                "ReleaseNote"
+            ],
+            "relatedLinks": []
         }
     ]
 }
