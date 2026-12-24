@@ -222,6 +222,19 @@
                 "ReleaseNote"
             ],
             "relatedLinks": []
+        },
+        {
+            "date": "2026-12-24T14:31:20.549Z",
+            "title": "Rstest 1.0: Testing at the Speed of Rspack - Rstest",
+            "url": "https://rstest.rs/blog/announcing-1-0",
+            "content": "Rspackを利用したJavaScriptテストフレームワークのRstest 1.0リリース。\nJavaScript APIとReporter APIの安定化、テスト実行速度とメモリ使用量の改善。\n`extends`によるRsbuild/Rslib/Rspackの設定再利用に対応している。\nBrowser Modeでの実ブラウザ上のコンポーネントテスト、`@rstest/playwright`によるE2Eテストをサポートする。",
+            "tags": [
+                "JavaScript",
+                "test",
+                "rspack",
+                "ReleaseNote"
+            ],
+            "relatedLinks": []
         }
     ]
 }
