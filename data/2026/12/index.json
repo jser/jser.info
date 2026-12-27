@@ -253,6 +253,24 @@
                     "url": "https://waypoint.reduxjs.org/blog/introducing-redux-waypoint"
                 }
             ]
+        },
+        {
+            "date": "2026-12-27T11:52:19.292Z",
+            "title": "Prisma ORM 8 is here, and it's a big deal",
+            "url": "https://www.prisma.io/blog/prisma-orm-8",
+            "content": "Prisma ORM 8リリース。\nスキーマを`contract.json`にコンパイルする方式へ変更、SQLファイルに代わるマイグレーショングラフとTypeScriptでのマイグレーションを導入。\nメソッドチェーン形式のクエリAPI、型付きJSONフィールド、`@@discriminator`/`@@base`によるモデルの継承、`@@fullTextIndex`による全文検索に対応など",
+            "tags": [
+                "prisma",
+                "ReleaseNote",
+                "TypeScript",
+                "database"
+            ],
+            "relatedLinks": [
+                {
+                    "title": "Release v8.0.1 · prisma/orm · GitHub",
+                    "url": "https://github.com/prisma/orm/releases/tag/v8.0.1"
+                }
+            ]
         }
     ]
 }
