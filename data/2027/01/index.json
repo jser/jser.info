@@ -1,0 +1,23 @@
+{
+    "list": [
+        {
+            "date": "2027-01-01T00:00:00.000Z",
+            "title": "5つの宣言からHTTP・SQL・ゼロ漏洩OAuth 2.1 MCPまで単一導出する ── yumemi 1.0 のコンパイラ駆動Webアーキテクチャ — yumemi",
+            "url": "https://yumemi.dev/ja/blog/five-declarative-words-to-zero-leak-mcp",
+            "content": "Gleam製の宣言的フルスタックWeb FW「yumemi 1.0」（Apache-2.0）。\n5語の宣言からHTTP・型付きSQL・SSR・OAuth 2.1 MCPを単一導出し、93条の静的検査と1バイト通知ライブ更新を備える。",
+            "tags": [
+                "Gleam",
+                "Cloudflare Workers",
+                "Web",
+                "MCP",
+                "OAuth"
+            ],
+            "relatedLinks": [
+                {
+                    "title": "canon-ical/yumemi",
+                    "url": "https://github.com/canon-ical/yumemi"
+                }
+            ]
+        }
+    ]
+}
