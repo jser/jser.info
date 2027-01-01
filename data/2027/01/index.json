@@ -1,0 +1,16 @@
+{
+    "list": [
+        {
+            "date": "2027-01-01T23:53:39.233Z",
+            "title": "What's new in Intlayer v10? Features and migration from v9 | Intlayer",
+            "url": "https://intlayer.org/doc/releases/v10",
+            "content": "Intlayer v10リリース。\n破壊的変更として、JSON/YAMLの`nodeType`構文を`$t`などの`$`構文に変更、`editor`設定を分割、`intlayer-cli`を削除。\nコンテンツルール、プレビュー版のFeature flagsとIntlayer Database、A/Bテストを追加。\n`intlayer live`の同一オリジンでの配信、`intlayer fill`のClaude Code/Codex/OpenCode対応を追加など",
+            "tags": [
+                "i18n",
+                "library",
+                "ReleaseNote"
+            ],
+            "relatedLinks": []
+        }
+    ]
+}
