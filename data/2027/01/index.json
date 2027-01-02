@@ -11,6 +11,18 @@
                 "ReleaseNote"
             ],
             "relatedLinks": []
+        },
+        {
+            "date": "2027-01-02T12:26:43.396Z",
+            "title": "Parcel 3 alpha 6: Frameworks",
+            "url": "https://v3.parceljs.org/blog/v3-alpha6/",
+            "content": "Parcel 3 alpha 6リリース。\nParcelを使ってフレームワークを作るためのプラグインAPIを追加。\nParcelではサーバとクライアントを1つのモジュールグラフで扱い、import文で依存関係を追跡できる。\nクライアント<->サーバ間のimportの処理を書けるLinkerプラグインや、エントリを決めるEntry Resolverプラグインを追加。\nReact Server ComponentsもLinkerとして実装するように変更。\nまた、exportごとにモジュールを分割するコード分割、Bun/Deno/Cloudflare Workers向けのビルドにも対応など",
+            "tags": [
+                "parcel",
+                "ReleaseNote",
+                "vite"
+            ],
+            "relatedLinks": []
         }
     ]
 }
