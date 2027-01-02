@@ -23,6 +23,19 @@
                 "vite"
             ],
             "relatedLinks": []
+        },
+        {
+            "date": "2027-01-02T12:31:23.285Z",
+            "title": "Typed Linting with TypeScript 7 | typescript-eslint",
+            "url": "https://typescript-eslint.io/blog/native-typescript-backends/",
+            "content": "typescript-eslint 8.78.0,でTypeScript 7.1の型情報を使ったLintを実験的にサポート。\n`projectService`の`EXPERIMENTAL_backend`でtsgo/tsrsを選択する設定と、TypeScript 6の併用が必要などの制限を解説している。\nプロセス間通信による処理時間への影響、`--concurrency`を使った性能比較、今後の改善についても紹介している。",
+            "tags": [
+                "TypeScript",
+                "ESLint",
+                "performance",
+                "article"
+            ],
+            "relatedLinks": []
         }
     ]
 }
